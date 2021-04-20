@@ -43,7 +43,7 @@ The concepts covered in this guide build on basic and advanced game building  an
 
 This guide has the following main sections
 
-### Quick Started
+### Quick Start
 
 The [Quick Start Guide](./Quick-Start) steps you through the process of setting up your first GitHub repository and deploying the test game to your web application.
 
