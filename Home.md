@@ -12,6 +12,7 @@ You can use this guide to step you through the process of setting an offline dev
     - [Skills Overview](#skills-overview)
     - [Expanding Your Skills](#expanding-your-skills)
 1. [Sections](#sections)
+    - [Quick Start](#quick-start)
     - [Getting Started](#getting-started)
 
 ## Skills
@@ -41,6 +42,10 @@ The concepts covered in this guide build on basic and advanced game building  an
 ## Sections
 
 This guide has the following main sections
+
+### Quick Started
+
+The [Quick Start Guide](./Quick-Start) steps you through the process of setting up your first GitHub repository and deploying the test game to your web application.
 
 ### Getting Started
 
