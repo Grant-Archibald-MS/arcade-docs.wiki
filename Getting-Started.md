@@ -41,7 +41,7 @@ Getting started with Azure is quick and easy. You can choose any of the followin
 
 In an education context there are a number of options available
 
-1. Azure for Students Starter [Try Azure for Students Starter](https://signup.azure.com/studentverification?offerType=2&correlationId=0D00D80BA9996F7F3121D715A82A6E20) Available to high school or secondary students. Developer web and mobile app scenarios and sign up without a credit card.
+1. Azure for Students Starter [Try Azure for Students Starter](https://signup.azure.com/studentverification?offerType=2&correlationId=0D00D80BA9996F7F3121D715A82A6E20) Available to high school or secondary students. Develope web and mobile app scenarios and sign up without a credit card.
 2. Azure Student [Azure Free Students](https://azure.microsoft.com/en-us/free/students/). Access all Student Starter benefits and add additional services like AI and Machine Learning, Compute and Data options
 3. Create Free Account [https://azure.microsoft.com/en-us/free/](https://azure.microsoft.com/en-us/free/). Available to educators and faculty.
 
